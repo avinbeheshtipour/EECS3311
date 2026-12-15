@@ -65,6 +65,11 @@ public class CLIView {
     }
 
     public static void main(String[] args) {
+        if (args.length > 0 && args[0].equals("--eval-session")) {
+            System.exit(EvalMain.run());
+            return;
+        }
+
         CommandLineOptions options;
         try {
             options = CommandLineOptions.parse(args);

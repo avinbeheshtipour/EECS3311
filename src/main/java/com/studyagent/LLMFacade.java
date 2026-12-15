@@ -16,6 +16,14 @@ public class LLMFacade {
         this.proxy = new GeminiProxy();
     }
 
+    /** Uses a supplied model client, primarily for local adapters and tests. */
+    public LLMFacade(LLMClient client) {
+        if (client == null) {
+            throw new IllegalArgumentException("LLM client must not be null.");
+        }
+        this.proxy = new GeminiProxy(client);
+    }
+
     /** Selects the Gemini model for every request; call before the first LLMFacade is created. */
     public static void useModel(String model) {
         GeminiClient.useModel(model);
