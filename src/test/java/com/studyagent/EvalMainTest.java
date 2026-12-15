@@ -67,7 +67,7 @@ class EvalMainTest {
 
         assertEquals("Q&A response", response.get("output").textValue());
         assertEquals(1, prompts.size());
-        assertEquals(true, prompts.get(0).startsWith("Topic: Plan my week for the midterm"));
+        assertEquals(true, prompts.get(0).contains("Student's question:\nPlan my week for the midterm"));
     }
 
     @Test
