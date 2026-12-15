@@ -1,0 +1,96 @@
+{
+  "input_id": "step-1",
+  "status": "completed",
+  "output": "Catalog Version: 2024-2025\n\nRequired Courses:\n- CS101 Introduction to Programming (3 credits)\n- CS102 Data Structures (3 credits)\n- CS201 Algorithms (3 credits)\n- CS301 Operating Systems (3 credits)\n- CS401 Software Engineering (3 credits)\n- MATH101 Calculus I (4 credits)\n- MATH201 Linear Algebra (3 credits)",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_f739f81569a84e46ab820ea6d2adcead",
+      "case_id": "java-course-preflight",
+      "input_id": "step-1",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_f739f81569a84e46ab820ea6d2adcead",
+      "input_id": "step-1",
+      "step_id": "step-1",
+      "submission_id": "submission-21fc5f8564fde5a16d22d7ca3d08e9a7",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "42df3fe99b12917c2075e55fb5c3deb4d0ed92020360ddd7e2d6a2ae671b2ed3",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "67d1103ca6cb976b1aa2c81d5ca63d4198b5889ae065cdd387c8592c06abd3a7"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}

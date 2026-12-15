@@ -1,0 +1,96 @@
+{
+  "input_id": "step-2",
+  "status": "completed",
+  "output": "Here is a 5-day study plan for mastering recursion:\n\n*   **Day 1: Fundamentals of Recursion**\n    *   Understand what recursion is (a function calling itself).\n    *   Learn the two essential components: the **base case** (stopping condition) and the **recursive step** (moving closer to the base case).\n    *   Practice simple examples like calculating factorials or counting down.\n\n*   **Day 2: The Call Stack and Memory**\n    *   Visualize how the call stack works during recursive execution.\n    *   Trace simple recursive functions manually on paper to understand how frames are pushed and popped.\n    *   Identify and understand **stack overflow errors** caused by missing or incorrect base cases.\n\n*   **Day 3: Classic Recursive Problems**\n    *   Implement classic algorithms: Fibonacci sequence, finding the Greatest Common Divisor (Euclidean algorithm), and reversing a string or array.\n    *   Analyze the difference between standard recursive Fibonacci and memoized/iterative approaches.\n\n*   **Day 4: Recursion on Data Structures**\n    *   Apply recursion to linear data structures (e.g., traversing linked lists).\n    *   Introduce tree structures (Binary Trees) and graph traversal concepts, as recursion is the natural approach for hierarchical data.\n\n*   **Day 5: Introduction to Backtracking & Review**\n    *   Learn the basics of backtracking (using recursion to build solutions incrementally and abandoning paths that fail, e.g., finding a path in a maze).\n    *   Review and solve 3–5 coding problems on platforms like LeetCode or HackerRank to solidify your understanding.",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_e709955f9f144457abbaf9052071a910",
+      "case_id": "java-course-preflight",
+      "input_id": "step-2",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_e709955f9f144457abbaf9052071a910",
+      "input_id": "step-2",
+      "step_id": "step-2",
+      "submission_id": "submission-1d077ba3fefae0106cc4f8ca87b80bd8",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "84cf05ee7ef8960d3b26bed78591f709f8adcd3e3f38fcf5d46a7b66a74d872d",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "9ad926e334ec4ee85440e10f12d2369eeb3463b2b5783a571b7155a9e033cd35"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}

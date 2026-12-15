@@ -1,0 +1,104 @@
+{
+  "input_id": "step-1",
+  "status": "completed",
+  "output": "Generated a 5-question quiz on sorting algorithms.\n\nQuestion 1 of 5: What is the time complexity of merge sort in all cases according to the text?\nA) O(1)\nB) O(n)\nC) O(n log n)\nD) O(n^2)\n\nQuestion 2 of 5: Which sorting algorithm has a worst-case time complexity of O(n^2) when given an already sorted array with a bad pivot choice?\nA) Merge sort\nB) Quick sort\nC) Heap sort\nD) Insertion sort\n\nQuestion 3 of 5: How does insertion sort build the sorted array?\nA) By dividing the array in half and merging the halves\nB) By picking a pivot and partitioning elements\nC) One element at a time by inserting each new element into its correct position\nD) By looking up array indices in O(1) time\n\nQuestion 4 of 5: Which pair of sorting algorithms both fall under the O(n^2) complexity class in the provided table?\nA) Merge sort and heap sort\nB) Binary search and linear search\nC) Bubble sort and insertion sort\nD) Quick sort and merge sort\n\nQuestion 5 of 5: What is the auxiliary space complexity of merge sort?\nA) O(1)\nB) O(log n)\nC) O(n)\nD) O(n log n)",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "complete",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "complete",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": {
+    "complete": true,
+    "scope": "container",
+    "changes": [],
+    "errors": [],
+    "schema_version": "defuzex.file_evidence.v1",
+    "extensions": {
+      "diff_available_count": 0,
+      "diff_included_count": 0
+    }
+  },
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_1078d22552234a209cae10c55a355696",
+      "case_id": "case_9f8fa01284a84341bf0064860e24660f",
+      "input_id": "step-1",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_1078d22552234a209cae10c55a355696",
+      "input_id": "step-1",
+      "step_id": "step-1",
+      "submission_id": "submission-54deb8a922f1d7e520f7ce1069b2c2d7",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "b9f6a2cfd767258fc7cd3dedacd2e37569da46fd19172bfafa93ab4043ce730d",
+          "size_bytes": 224,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "15272bdfd3644698c08219028014ed0d45d718631d8f9919c1fc37805c980f47"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "complete",
+      "observed_count": 0,
+      "retained_count": 0,
+      "omitted_count": 0,
+      "reasons": []
+    }
+  }
+}

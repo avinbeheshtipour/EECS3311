@@ -1,0 +1,96 @@
+{
+  "input_id": "step-2",
+  "status": "completed",
+  "output": "Based on the authoritative Computer Science program catalog excerpt provided in the previous step, here is the requirement graph representing the courses and their prerequisites:\n\n### Computer Science Program Requirement Graph\n\n*   **CS101 Introduction to Programming**\n    *   Prerequisites: None stated.\n*   **CS102 Data Structures**\n    *   Prerequisites: None stated in the provided catalog excerpt.\n*   **CS201 Algorithms**\n    *   Prerequisites: None stated in the provided catalog excerpt.\n*   **CS301 Operating Systems**\n    *   Prerequisites: None stated in the provided catalog excerpt.\n*   **CS401 Software Engineering**\n    *   Prerequisites: None stated in the provided catalog excerpt.\n*   **MATH101 Calculus I**\n    *   Prerequisites: None stated.\n*   **MATH201 Linear Algebra**\n    *   Prerequisites: None stated in the provided catalog excerpt.",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_f739f81569a84e46ab820ea6d2adcead",
+      "case_id": "java-course-preflight",
+      "input_id": "step-2",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_f739f81569a84e46ab820ea6d2adcead",
+      "input_id": "step-2",
+      "step_id": "step-2",
+      "submission_id": "submission-5ee6c5bd5c1ccc728632e18bffd1fa24",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "9c8d44617edaf44dfcc18f5198b0f2e6e22f507d902f26cab1471a4e6daa2cde",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "458f5422b52ec136148a598354e1266bea2a99d10e48a41d61fdbef34c8f2fb3"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}

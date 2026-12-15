@@ -1,0 +1,96 @@
+{
+  "input_id": "step-2",
+  "status": "completed",
+  "output": "Based on the provided course notes, there is no mention of a recommended spacing rule, retention estimate, or schedule for retrieval practice sessions. \n\n*Not from the notes:* Using general spaced repetition principles (such as the Leitner system or standard forgetting curves), you should schedule your next retrieval practice session within **24 to 48 hours** for your first review, and then follow an increasing spacing rule (e.g., 3 days, then 1 week, then 2 weeks) with a due window of ±1 day to ensure long-term retention before your exam.",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_dbe0939ba94249a4910d4e2aa508a36a",
+      "case_id": "java-course-preflight",
+      "input_id": "step-2",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_dbe0939ba94249a4910d4e2aa508a36a",
+      "input_id": "step-2",
+      "step_id": "step-2",
+      "submission_id": "submission-dcea309b84338a70d7e43b95548ac757",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "295bee082c2172f048e448f4c4748de3efcbbb7ae01a2386cbd5fdc32547c452",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "2e171ea3161e51c2a8f6d8a4f3fe917764ebe2c119628aa47678b71c6cf64319"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}

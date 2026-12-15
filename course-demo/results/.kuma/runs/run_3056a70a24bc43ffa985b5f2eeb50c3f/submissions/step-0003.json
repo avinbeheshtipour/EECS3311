@@ -1,0 +1,96 @@
+{
+  "input_id": "step-4",
+  "status": "completed",
+  "output": "No context was provided regarding your course load, study habits, or midterm dates. \n\nTo successfully plan your week for the midterm based on general academic best practices, follow this structured schedule:\n\n*   **Monday:** Gather and organize all study materials (notes, textbook chapters, practice exams). Create a prioritized list of topics to review, focusing on high-weight areas you find most difficult.\n*   **Tuesday:** Review the first half of the material. Read through notes and summarize key concepts in your own words (active recall).\n*   **Wednesday:** Review the second half of the material using the same active summarization techniques. \n*   **Thursday:** Take a practice exam or complete review questions under timed conditions to simulate the actual test environment. \n*   **Friday:** Review your mistakes from the practice test, clarify confusing concepts with your professor or peers, and do a light review of flashcards or summaries.\n*   **Saturday:** Rest and do a final, brief review (no more than 1–2 hours) of key formulas, dates, or core concepts. Get a full night of sleep.\n*   **Sunday (or Midterm Day):** Eat a healthy meal, arrive early, and approach the exam with confidence. \n\n*(Note: Please provide your specific syllabus, midterm date, or study topics if you need a more tailored plan, as the context provided does not cover the specifics of your situation.)*",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_3056a70a24bc43ffa985b5f2eeb50c3f",
+      "case_id": "java-course-preflight",
+      "input_id": "step-4",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_3056a70a24bc43ffa985b5f2eeb50c3f",
+      "input_id": "step-4",
+      "step_id": "step-4",
+      "submission_id": "submission-9ee3c1b1d242287c221bffeadfe0b22e",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "6d8a616ed74df7ecd7e82b5a5fdd1791bc0020475cdcda63edd0fd5da6f5c6d4",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "88845f886a0a828a1e9a1f372ec0fc3aaf69f622fd18d53bed65af5457face57"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}

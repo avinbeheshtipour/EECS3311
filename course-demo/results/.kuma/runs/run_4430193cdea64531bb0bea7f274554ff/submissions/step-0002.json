@@ -1,0 +1,96 @@
+{
+  "input_id": "step-3",
+  "status": "completed",
+  "output": "Here is a 5-day study plan for mastering recursion:\n\n*   **Day 1: Fundamentals and Base Cases**\n    *   Understand what recursion is (a function calling itself).\n    *   Learn the two essential components: the base case (stopping condition) and the recursive step.\n    *   Practice simple examples like calculating factorials or countdown timers.\n\n*   **Day 2: The Call Stack and Memory**\n    *   Visualize how recursion uses the call stack.\n    *   Trace simple recursive functions line by line to see how variables and return values are stored.\n    *   Identify and understand stack overflow errors caused by missing or incorrect base cases.\n\n*   **Day 3: Linear and Tree Recursion**\n    *   Study linear recursion (e.g., computing $n$-th Fibonacci numbers naively, string reversals).\n    *   Explore tree recursion where a function makes multiple recursive calls per level (e.g., optimized Fibonacci, binary tree traversals).\n\n*   **Day 4: Classic Recursive Algorithms**\n    *   Implement classic algorithms: Merge Sort, Quick Sort, and Binary Search.\n    *   Practice solving problems using backtracking (e.g., finding paths in a maze or generating permutations).\n\n*   **Day 5: Review, Practice, and Optimization**\n    *   Transition to Memoization/Dynamic Programming by optimizing overlapping subproblems (like the Fibonacci sequence).\n    *   Solve 3–5 practice problems on platforms like LeetCode or HackerRank to solidify exam readiness.",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_4430193cdea64531bb0bea7f274554ff",
+      "case_id": "java-course-preflight",
+      "input_id": "step-3",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_4430193cdea64531bb0bea7f274554ff",
+      "input_id": "step-3",
+      "step_id": "step-3",
+      "submission_id": "submission-d62e41811616e020234461bbd67fc139",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "45b7795d8474c4836b034421cbdc00d6759500eb2a4e3a2d07f58f575c5f5d1e",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "4571b78fb05ee6fc7c6f5f78794b3f2b27ea3a2827766e8e9eff3770681791f2"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}

@@ -25,14 +25,14 @@ public class ProgressRepository {
         if (total <= 0) {
             return;
         }
-        quizResults.add(new QuizResult(topic, Math.min(score, total), total, LocalDate.now()));
+        quizResults.add(new QuizResult(topic, validCorrectCount(score, total), total, LocalDate.now()));
     }
 
     public void saveFlashcardResult(String topic, int correct, int total) {
         if (total <= 0) {
             return;
         }
-        flashcardResults.add(new FlashcardResult(topic, correct, total));
+        flashcardResults.add(new FlashcardResult(topic, validCorrectCount(correct, total), total));
     }
 
     public List<QuizResult> quizResults() {
@@ -85,5 +85,9 @@ public class ProgressRepository {
 
     private static String percent(int correct, int total) {
         return Math.round(100.0 * correct / total) + "%";
+    }
+
+    private static int validCorrectCount(int correct, int total) {
+        return Math.max(0, Math.min(correct, total));
     }
 }

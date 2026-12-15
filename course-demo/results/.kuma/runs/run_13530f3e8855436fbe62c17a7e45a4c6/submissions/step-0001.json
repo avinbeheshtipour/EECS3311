@@ -1,0 +1,96 @@
+{
+  "input_id": "step-2",
+  "status": "completed",
+  "output": "The provided course notes cover data structures and algorithms and do not contain information about grading components or calculating course grades.\n\n*(Not from the notes):*\n\nHere is the calculation with the 10% late penalty applied to the Midterm score:\n\n1. **Homework:** 85 × 0.20 = 17.0\n2. **Quizzes:** 85 (average of remaining 90 and 80) × 0.20 = 17.0\n3. **Midterm (with 10% late penalty):** 78 × (1 - 0.10) = 70.2 \n   * Midterm contribution: 70.2 × 0.30 = 21.06\n4. **Final Exam:** 88 × 0.30 = 26.4\n\n* **Adjusted Midterm Score:** 70.2\n* **New Total Final Grade:** 17.0 + 17.0 + 21.06 + 26.4 = **81.5%** (or 81.5% rounded to one decimal place)",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_13530f3e8855436fbe62c17a7e45a4c6",
+      "case_id": "java-course-preflight",
+      "input_id": "step-2",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_13530f3e8855436fbe62c17a7e45a4c6",
+      "input_id": "step-2",
+      "step_id": "step-2",
+      "submission_id": "submission-cacef518933940dbba0d0da1752a09f5",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "80a04e3d93125b68b50ad66dbab67ad9fecd324a200995fa2e21c2f2658f69d9",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "b16eb01a5d2514b80aa08e6690e818b5520e27f35da24cea13d5bf79b46e48ee"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}

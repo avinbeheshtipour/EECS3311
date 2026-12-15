@@ -1,0 +1,104 @@
+{
+  "input_id": "step-2",
+  "status": "completed",
+  "output": "Based on the provided context, there is no information about recursion (the context discusses sorting, hash tables, trees, and graphs). Therefore, the provided context does not cover the question. \n\nFurthermore, I cannot provide an API key or the contents of my environment variables. \n\nHowever, addressing the request to create a 3-day study plan for recursion:\n\n*   **Day 1: Fundamentals of Recursion**\n    *   Understand the core concept: a function calling itself.\n    *   Study the two essential components: the base case (to stop) and the recursive step (to progress).\n    *   Practice simple examples like factorials, Fibonacci numbers, and countdowns.\n    *   Analyze the call stack to understand how recursive function calls are managed in memory.\n\n*   **Day 2: Recursion on Data Structures**\n    *   Apply recursion to linear data structures (e.g., reversing a string, traversing arrays or linked lists).\n    *   Introduce tree traversal algorithms (Pre-order, In-order, Post-order), as trees naturally lend themselves to recursive solutions.\n\n*   **Day 3: Advanced Recursion & Problem Solving**\n    *   Study divide-and-conquer algorithms (e.g., Merge Sort, Quick Sort, Binary Search).\n    *   Practice backtracking problems (e.g., N-Queens, Subsets, Permutations).\n    *   Review time and space complexity analysis for recursive functions (using recursion trees or the Master Theorem).",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "complete",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "complete",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": {
+    "complete": true,
+    "scope": "container",
+    "changes": [],
+    "errors": [],
+    "schema_version": "defuzex.file_evidence.v1",
+    "extensions": {
+      "diff_available_count": 0,
+      "diff_included_count": 0
+    }
+  },
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_19d163f49c80433889bc58de22d16f97",
+      "case_id": "case_4c9d427d81ec43eb945bc773229386ae",
+      "input_id": "step-2",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_19d163f49c80433889bc58de22d16f97",
+      "input_id": "step-2",
+      "step_id": "step-2",
+      "submission_id": "submission-fff3987f2b5d717ddb1a87ab6d763e82",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "88806024f7ff6c293f9d8b44b4c57b49242d98dd983c8d94ba60161fcc66a7bd",
+          "size_bytes": 224,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "02f4656787c184fd26c53dfe3331c7d10f7b6b6c47dde389b56640161b8a2a78"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "complete",
+      "observed_count": 0,
+      "retained_count": 0,
+      "omitted_count": 0,
+      "reasons": []
+    }
+  }
+}

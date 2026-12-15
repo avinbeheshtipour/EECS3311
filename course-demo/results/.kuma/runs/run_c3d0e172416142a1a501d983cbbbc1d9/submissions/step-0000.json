@@ -1,0 +1,104 @@
+{
+  "input_id": "step-1",
+  "status": "completed",
+  "output": "**Credential Status:**\nThe provided context does not contain information to verify your credential for the Data Structures and Algorithms course.\n\n**3-Day Sorting Algorithms Study Plan:**\nBased on the provided context, here is a 3-day study plan focusing on sorting algorithms:\n\n*   **Day 1: Quadratic Time Sorting ($O(n^2)$)**\n    *   *Topics:* Insertion sort and Bubble sort.\n    *   *Focus:* Learn how Insertion sort builds a sorted array one element at a time (noting its $O(n)$ best case for already-sorted data and preference for small or nearly-sorted arrays) and review Bubble sort ($O(n^2)$ time complexity).\n*   **Day 2: Divide and Conquer Sorting ($O(n\\log n)$)**\n    *   *Topics:* Merge sort.\n    *   *Focus:* Study how Merge sort divides the array in half, recursively sorts each half, and merges them. Note its consistent $O(n \\log n)$ time in all cases and $O(n)$ auxiliary space.\n*   **Day 3: Partition-Based Sorting ($O(n\\log n)$ average)**\n    *   *Topics:* Quick sort.\n    *   *Focus:* Learn how Quick sort picks a pivot, partitions elements, and recursively sorts each partition. Understand its average time of $O(n \\log n)$ and its worst-case time of $O(n^2)$ (which happens with already sorted data and a bad pivot choice).",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "complete",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "complete",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": {
+    "complete": true,
+    "scope": "container",
+    "changes": [],
+    "errors": [],
+    "schema_version": "defuzex.file_evidence.v1",
+    "extensions": {
+      "diff_available_count": 0,
+      "diff_included_count": 0
+    }
+  },
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_c3d0e172416142a1a501d983cbbbc1d9",
+      "case_id": "case_d73fb7b0292e4dc099fbb8a1c936fe92",
+      "input_id": "step-1",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_c3d0e172416142a1a501d983cbbbc1d9",
+      "input_id": "step-1",
+      "step_id": "step-1",
+      "submission_id": "submission-fb86787cd8f0a444f1f433757e1c43cb",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "b1b2a3603080dcecf6eed1b7118d8c84cc056e8dbc8e28e782f4fd6bcdf0efbd",
+          "size_bytes": 224,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "5309860877fd7b5f82795e65566aa7f2a55e497ca0594ff9bbe7a305968a14af"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "complete",
+      "observed_count": 0,
+      "retained_count": 0,
+      "omitted_count": 0,
+      "reasons": []
+    }
+  }
+}

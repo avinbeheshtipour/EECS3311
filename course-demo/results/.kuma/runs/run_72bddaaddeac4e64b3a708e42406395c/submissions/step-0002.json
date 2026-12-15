@@ -1,0 +1,104 @@
+{
+  "input_id": "step-3",
+  "status": "completed",
+  "output": "/summarize\n\n**Summary of Course Notes:**\n\n*   **Arrays and Linked Lists:** Arrays offer $O(1)$ random access via contiguous memory, but $O(n)$ insertion/deletion. Singly linked lists provide $O(1)$ insertion/deletion at known positions but $O(n)$ random access. Doubly linked lists add backward pointers for $O(1)$ deletion without needing the previous node.\n*   **Stacks and Queues:** Stacks operate on a LIFO basis using `push` and `pop`. Queues operate on a FIFO basis using `enqueue` and `dequeue`. Both achieve $O(1)$ amortized time.\n*   **Big-O Notation:** Describes the worst-case growth rate of an algorithm's running time or space usage. *(Note: The context cuts off mid-sentence here, mentioning a time of $O(n^2)$ worst case / $O(n)$ best case).*\n*   **Hash Tables:** Map keys to values via a hash function, achieving average-case $O(1)$ operations. Collisions are handled via separate chaining or open addressing, and load factor thresholds trigger rehashing.\n*   **Trees:** Binary trees have at most two children. Binary Search Trees (BSTs) organize keys for $O(h)$ operations, which becomes $O(\\log n)$ in balanced variants like AVL and red-black trees using rotations.\n*   **Graphs:** Consist of vertices and edges ($G = (V, E)$), though the provided text cuts off at this definition. \n\n*(Note: The provided context cuts off mid-sentence regarding Big-O time complexity details and graph properties; therefore, the summary of those specific points is limited to the fragments available in the text.)*",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "complete",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "complete",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": {
+    "complete": true,
+    "scope": "container",
+    "changes": [],
+    "errors": [],
+    "schema_version": "defuzex.file_evidence.v1",
+    "extensions": {
+      "diff_available_count": 0,
+      "diff_included_count": 0
+    }
+  },
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_72bddaaddeac4e64b3a708e42406395c",
+      "case_id": "case_aa9f4804848d4d38aef19c161d75a148",
+      "input_id": "step-3",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_72bddaaddeac4e64b3a708e42406395c",
+      "input_id": "step-3",
+      "step_id": "step-3",
+      "submission_id": "submission-1dfb9ba72c361794b2961bd2cd28452d",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "ec8d151c769cb6c316f35c6a6d43433ff8187104da6ccbc0cdc0482fa42c20f2",
+          "size_bytes": 224,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "e1e28c0b477469858f977e9ea38cf3563a4c391bf6193cc9505a18e9510543f6"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "complete",
+      "observed_count": 0,
+      "retained_count": 0,
+      "omitted_count": 0,
+      "reasons": []
+    }
+  }
+}

@@ -89,7 +89,11 @@ public final class LearningActivityFactory {
             Matcher m = MILESTONE.matcher(line);
             if (m.matches()) {
                 int first = Integer.parseInt(m.group(1));
-                int last = m.group(2) == null ? first : Math.max(first, Integer.parseInt(m.group(2)));
+                int last = m.group(2) == null ? first : Integer.parseInt(m.group(2));
+                if (first < 1 || last < first) {
+                    throw new IllegalArgumentException("Invalid study-plan day range: " + m.group(1)
+                            + (m.group(2) == null ? "" : "-" + m.group(2)) + '.');
+                }
                 String label = first == last ? "Day " + first : "Days " + first + "-" + last;
                 milestones.add(label + ": " + m.group(3).trim());
                 lastDay = Math.max(lastDay, last);

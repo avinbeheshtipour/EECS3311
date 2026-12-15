@@ -1,0 +1,104 @@
+{
+  "input_id": "step-1",
+  "status": "completed",
+  "output": "Based on the provided context, here is a plan for a retrieval practice session focused on sorting algorithms (specifically insertion sort and merge sort, alongside quick sort, bubble sort, and heap sort from the notes):\n\n**1. Recall and Define (Active Recall)**\n*   **Merge Sort:** Write down how it works (divides the array in half, recursively sorts each half, and merges the sorted halves) and its time complexity ($O(n \\log n)$ in all cases) and auxiliary space complexity ($O(n)$).\n*   **Insertion Sort:** Write down its mechanism (builds the sorted array one element at a time by inserting each new element into its correct position) and its time complexities ($O(n^2)$ worst case, $O(n)$ best case when already sorted).\n\n**2. Compare and Contrast (Elaborative Interrogation)**\n*   Compare the efficiency of both algorithms based on input size and initial order. Note when insertion sort is preferred (small arrays or nearly-sorted data) versus merge sort ($O(n \\log n)$ in all cases).\n\n**3. Categorize by Complexity Classes**\n*   Place the sorting algorithms into their respective Big-O categories based on the context table:\n    *   $O(n \\log n)$: Merge sort, heap sort (and quick sort on average).\n    *   $O(n^2)$: Bubble sort, insertion sort (and quick sort in the worst case).\n\n*(Note: The provided context does not cover specific step-by-step practice questions, code implementations, or flashcard prompts for sorting algorithms beyond their high-level descriptions, time/space complexities, and best-case/worst-case behaviors.)*",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "complete",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "complete",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": {
+    "complete": true,
+    "scope": "container",
+    "changes": [],
+    "errors": [],
+    "schema_version": "defuzex.file_evidence.v1",
+    "extensions": {
+      "diff_available_count": 0,
+      "diff_included_count": 0
+    }
+  },
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_ef3330a816064e719f15d0536f3f2fb1",
+      "case_id": "case_b34266f312c54b08a9235cfa76c4d82d",
+      "input_id": "step-1",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_ef3330a816064e719f15d0536f3f2fb1",
+      "input_id": "step-1",
+      "step_id": "step-1",
+      "submission_id": "submission-a15ecb5d6b75fc2fcf45b206cac80f41",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "5b45cc0a8f465aeafa6e750d93fd5dec5a89c9bbf1a6d25edc07f12eff3c5282",
+          "size_bytes": 224,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "91824d7a6e878b3380be96cd23ff6cdca72dc964b917a211048394875990a150"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "complete",
+      "observed_count": 0,
+      "retained_count": 0,
+      "omitted_count": 0,
+      "reasons": []
+    }
+  }
+}

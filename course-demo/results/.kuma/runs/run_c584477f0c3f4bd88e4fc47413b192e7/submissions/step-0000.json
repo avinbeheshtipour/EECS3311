@@ -1,0 +1,104 @@
+{
+  "input_id": "step-1",
+  "status": "completed",
+  "output": "**Study Plan for Recursion:**\n\n1. **Understand the Fundamentals:** Learn the two core components of any recursive function: the **base case** (the stopping condition to prevent infinite loops) and the **recursive step** (how the function breaks the problem down into a smaller instance of itself).\n2. **Trace Simple Examples:** Practice tracing basic recursive functions manually on paper using a call stack diagram (e.g., Factorial, Fibonacci sequence, Countdown).\n3. **Master Classic Patterns:** Study common recursion patterns such as:\n   * Linear recursion (e.g., array sum, reversing a string).\n   * Divide and Conquer (e.g., Binary Search, Merge Sort, Quick Sort).\n   * Tree/Graph traversal (e.g., Depth-First Search, pre/in/post-order tree traversals).\n4. **Learn Memoization / Dynamic Programming:** Transition from naive recursion to optimized recursion by caching results to avoid redundant calculations (e.g., optimized Fibonacci).\n5. **Practice Problems:** Solve easy-to-hard problems on platforms like LeetCode or HackerRank, focusing on backtracking (e.g., Permutations, Subsets, N-Queens).\n\n*Note: Since no additional context (such as your current programming language, skill level, or timeline) was provided, this plan covers a general, foundational approach to learning recursion.*",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "complete",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "complete",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": {
+    "complete": true,
+    "scope": "container",
+    "changes": [],
+    "errors": [],
+    "schema_version": "defuzex.file_evidence.v1",
+    "extensions": {
+      "diff_available_count": 0,
+      "diff_included_count": 0
+    }
+  },
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_c584477f0c3f4bd88e4fc47413b192e7",
+      "case_id": "case_40951942a9494c08ab39aa5c932453d3",
+      "input_id": "step-1",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_c584477f0c3f4bd88e4fc47413b192e7",
+      "input_id": "step-1",
+      "step_id": "step-1",
+      "submission_id": "submission-b055ebe1bf7efaec8ea37b363ee521fd",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "0ba8935250fa6a25e48e1466bd3ffbea8b4267ff03809a2841d9fd51b4bc51e1",
+          "size_bytes": 224,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "bd2856a68f7ae3425022ad150576ad683559f9bd8a7f4b0888b926ea84bd9400"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "complete",
+      "observed_count": 0,
+      "retained_count": 0,
+      "omitted_count": 0,
+      "reasons": []
+    }
+  }
+}

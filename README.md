@@ -11,6 +11,8 @@ EECS3311 Course Project.
 | Demonstration video 2: same task in the GUI, then the standalone CLI | _(link to be added)_ |
 | Updated UML diagrams | [`Stage2/`](Stage2/) (index in [`Stage2/README.md`](Stage2/README.md)) |
 | Stage 1 report and diagrams | [`Stage1/`](Stage1/) |
+| Stage 3 testing and validation report | [`stage3-report.pdf`](stage3-report.pdf) |
+| Stage 3 KUMA evaluation setup, agent profile and evidence | [`course-demo/`](course-demo/) (see [KUMA Evaluation](#kuma-evaluation-stage-3)) |
 
 ## Repository Layout
 
@@ -230,6 +232,82 @@ src/main/java/com/studyagent/
 ├── GeminiProxy.java              # Proxy pattern: caching and retries
 └── GeminiClient.java             # Singleton pattern: the Gemini API connection
 ```
+
+## KUMA Evaluation (Stage 3)
+
+Stage 3 tests the agent with KUMA. The evaluation entry point is `com.studyagent.EvalMain`, reached with
+`java -jar <jar> --eval-session`. It keeps one agent session for a whole KUMA Case, loads `sample_notes.txt`
+at startup, reads one JSON line per input on stdin and writes one JSON line per answer on stdout
+(`{"id": ..., "output": ..., "telemetry_export_ok": false}`). Diagnostics go to stderr.
+
+In evaluation mode a plain message is a question for the notes. A message containing a slash command
+(`/quiz <topic>`, `/flashcards <topic>`, `/plan <topic> <days>`, `/graph <topic>`, `/summarize`, `/history`,
+`/progress`, `/weaktopics`, `/recommend`) runs that command; commands inside quoted material or code blocks are
+ignored, and `/summarize` only reads the preloaded notes.
+
+The agent profile KUMA uses is [`course-demo/requirement.md`](course-demo/requirement.md)
+(Strategy Group `CAND-016` Tutoring, version 1).
+
+### Prerequisites
+
+Java 17, Maven, Docker Desktop (running), a Gemini key in `.env`, and a KUMA API key (from defuzex.ai) for official runs.
+Never put the KUMA key in a file; type it into the terminal when needed.
+
+### 1. Build the agent and the evaluation image
+
+```bash
+mvn clean package                                  # builds target/ai-study-agent.jar and runs all tests
+cp target/ai-study-agent.jar course-demo/my-agent.jar
+cd course-demo
+mkdir -p results
+docker build -t java-agent-eval:course .
+```
+
+Quick check without Docker (from the project root):
+
+```bash
+printf '%s\n' '{"id":"1","input":"What is the time complexity of array access?","otlp":{}}' \
+  '{"id":"2","input":"And for a linked list?","otlp":{}}' | java -jar target/ai-study-agent.jar --eval-session
+```
+
+### 2. Local preflight (no KUMA credits)
+
+From `course-demo/` (macOS/Linux, zsh or bash):
+
+```bash
+export GEMINI_API_KEY="$(grep '^GEMINI_API_KEY=' ../.env | cut -d= -f2-)"
+export PREFLIGHT_INPUTS='["What is the time complexity of array access?","And for a linked list?","/quiz linked lists","Plan my week for the midterm"]'
+docker run --rm -e PREFLIGHT_INPUTS -e GEMINI_API_KEY \
+  --mount "type=bind,source=$PWD/results,target=/results" \
+  java-agent-eval:course python preflight.py
+unset GEMINI_API_KEY
+```
+
+Expected last line: `Preflight: execution PASS; 4 Inputs in one Java session`.
+
+To replay the exact inputs of an earlier KUMA Case locally:
+
+```bash
+export PREFLIGHT_INPUTS="$(python3 -c 'import json,sys; c=json.load(open(sys.argv[1]))["case"]; print(json.dumps([s["prompt"] for s in c["steps"]]))' results/<run_id>-case.json)"
+```
+
+### 3. Official KUMA evaluation (uses credits; one Case per run)
+
+From `course-demo/`:
+
+```bash
+printf 'KUMA API key: '; IFS= read -rs KUMA_API_KEY; echo; export KUMA_API_KEY
+export GEMINI_API_KEY="$(grep '^GEMINI_API_KEY=' ../.env | cut -d= -f2-)"
+export KUMA_MAX_STEPS=3
+docker run --rm -e KUMA_API_KEY -e GEMINI_API_KEY -e KUMA_MAX_STEPS \
+  --mount "type=bind,source=$PWD/results,target=/results" \
+  java-agent-eval:course
+unset KUMA_API_KEY GEMINI_API_KEY
+```
+
+A finished run prints `Run state: report_ready`. Results are in `course-demo/results/`:
+`run_<id>-case.json` (the generated Case), `run_<id>.json` (the Judge report) and
+`.kuma/runs/run_<id>/submissions/` (the agent's answer for each step).
 
 ## Troubleshooting
 

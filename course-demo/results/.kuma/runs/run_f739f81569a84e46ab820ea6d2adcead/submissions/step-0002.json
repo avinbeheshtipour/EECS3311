@@ -1,0 +1,96 @@
+{
+  "input_id": "step-3",
+  "status": "completed",
+  "output": "Based on the 2024-2025 Computer Science program catalog and the student's academic record, here is the audit of their progress:\n\n### 1. Course / Credit Evidence\n* **CS101 (Introduction to Programming):** Completed with a grade of A (3 credits earned)\n* **CS102 (Data Structures):** Completed with a grade of B (3 credits earned)\n* **CS201 (Algorithms):** Completed with a grade of C (3 credits earned)\n* **MATH101 (Calculus I):** Completed with a grade of A (4 credits earned)\n* **CS301 (Operating Systems):** In Progress (0 credits earned yet)\n\n### 2. Exceptions\n* **Unmet Prerequisites:** None, as the provided catalog excerpt lists no prerequisites for any of the required courses. \n* **Unrecognized Courses:** All listed courses (CS101, CS102, CS201, MATH101, CS301) exist in the 2024-2025 catalog. There are no extraneous or unrecognized courses on the student's record.\n\n### 3. Remaining Gaps to Complete the Program\nTo fulfill the 2024-2025 Computer Science degree requirements, the student still needs to complete:\n* **CS301:** Operating Systems (3 credits) — *Currently in progress*\n* **CS401:** Software Engineering (3 credits) — *Not yet started*\n* **MATH201:** Linear Algebra (3 credits) — *Not yet started*\n\n*(Note: The provided course notes on Data Structures and Algorithms do not cover degree audit policies or graduation requirements.)*",
+  "error": null,
+  "capture_status": {
+    "file_snapshot": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "file_diff": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "logs": {
+      "status": "skipped",
+      "reasons": []
+    },
+    "sensitive_scan": {
+      "status": "complete",
+      "reasons": []
+    },
+    "traces": {
+      "status": "complete",
+      "reasons": []
+    }
+  },
+  "file_evidence": null,
+  "local_diffs": {},
+  "logs": [],
+  "missing": [],
+  "dropped_count": 0,
+  "extensions": {
+    "allow_sensitive": false,
+    "sensitive_detected": false,
+    "trace_evidence": {
+      "schema_version": "defuzex.trace_evidence.v1",
+      "run_id": "run_f739f81569a84e46ab820ea6d2adcead",
+      "case_id": "java-course-preflight",
+      "input_id": "step-3",
+      "spans": [],
+      "dropped_count": 0,
+      "truncated": false,
+      "reasons": []
+    },
+    "trace_capture_summary": {
+      "schema_version": "defuzex.trace_capture_summary.v1",
+      "sampling_policy": "deterministic_topology_v1",
+      "observed_spans": 0,
+      "retained_spans": 0,
+      "dropped_spans": 0,
+      "dropped_attributes_events": 0,
+      "topology_complete": true,
+      "observed_log_records": 0,
+      "retained_log_records": 0,
+      "dropped_log_records": 0,
+      "dropped_log_fields": 0
+    },
+    "runtime_evidence": {
+      "schema_version": "defuzex.runtime_evidence.v1",
+      "run_id": "run_f739f81569a84e46ab820ea6d2adcead",
+      "input_id": "step-3",
+      "step_id": "step-3",
+      "submission_id": "submission-3761cc37513e9a38ca260ec94fa5eed9",
+      "components": [
+        {
+          "component_id": "component-0000",
+          "sequence": 0,
+          "kind": "artifact_snapshot",
+          "artifact_id": "opentelemetry-trace-evidence",
+          "sha256": "4d5cb3725f9c0d7fd884b696fccfa5663f23de062738e8a795e95bd8ed0802fe",
+          "size_bytes": 208,
+          "media_type": "application/vnd.defuzex.trace-evidence+json"
+        },
+        {
+          "component_id": "component-0001",
+          "sequence": 1,
+          "kind": "agent_response_claim",
+          "claim_id": "submission-response",
+          "claim": "completed",
+          "text_sha256": "52a3795cc7bb85ecd7b6912ab38e14a7ca50fec3ee1bd21265fe7118172d8aea"
+        }
+      ]
+    },
+    "runtime_file_sources": {},
+    "file_observation_summary": {
+      "status": "not_captured",
+      "observed_count": null,
+      "retained_count": 0,
+      "omitted_count": null,
+      "reasons": [
+        "not_enabled"
+      ]
+    }
+  }
+}
